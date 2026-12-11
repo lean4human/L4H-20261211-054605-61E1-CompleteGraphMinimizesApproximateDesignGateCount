@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-054605-61E1-CompleteGraphMinimizesApproximateDesignGateCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each graph $G$ in the sampling model below, write $m_G(q,t,\\epsilon)$ for the least nonnegative gate count at which the ensemble is a multiplicative-error $\\epsilon$-approximate unitary $t$-design. Set $m_G(q,t,\\epsilon)=+\\infty$ if no such count exists.\n\nBelkin, Allen, and Clark conjecture both of the following.\n\n1. For every $n\\ge 2$, $q\\ge 2$, $t\\ge 1$, and $\\epsilon>0$, and every simple graph $G$ on $n$ vertices with at least one edge, the complete graph $K_n$ obeys\n   $$m_{K_n}(q,t,\\epsilon)\\le m_G(q,t,\\epsilon).$$\n2. For every fixed $q\\ge 2$, $t\\ge 1$, and $\\epsilon>0$, the complete graph obeys\n   $$m_{K_n}(q,t,\\epsilon)=\\Theta(n\\log n)\\qquad (n\\to\\infty).$$\n   Explicitly, there are constants $c,C>0$ and an integer $N\\ge 2$, which may depend on $q,t,\\epsilon$, such that for every $n\\ge N$,\n   $$c n\\log n\\le m_{K_n}(q,t,\\epsilon)\\le C n\\log n.$$",
+          "title": "Does the complete graph minimize the gate count for approximate unitary designs?",
+          "value": "The conjecture identifies the smallest gate count among uniformly edge-sampled circuits and specifies how that count grows for the complete graph."
+        },
+        "zh": {
+          "statement": "对下文采样模型中的每张图 $G$，以 $m_G(q,t,\\epsilon)$ 表示该系综达到乘性误差 $\\epsilon$ 的近似酉 $t$-设计所需的最小非负门数。若不存在这样的门数，令 $m_G(q,t,\\epsilon)=+\\infty$。\n\nBelkin、Allen 和 Clark 提出了以下两项断言。\n\n1. 对每个 $n\\ge 2$、$q\\ge 2$、$t\\ge 1$、$\\epsilon>0$，以及每张有 $n$ 个顶点且至少有一条边的简单图 $G$，完全图 $K_n$ 满足\n   $$m_{K_n}(q,t,\\epsilon)\\le m_G(q,t,\\epsilon).$$\n2. 对每组固定的 $q\\ge 2$、$t\\ge 1$、$\\epsilon>0$，完全图满足\n   $$m_{K_n}(q,t,\\epsilon)=\\Theta(n\\log n)\\qquad (n\\to\\infty).$$\n   具体而言，存在可依赖于 $q,t,\\epsilon$ 的常数 $c,C>0$ 和整数 $N\\ge 2$，使得对每个 $n\\ge N$，\n   $$c n\\log n\\le m_{K_n}(q,t,\\epsilon)\\le C n\\log n.$$",
+          "title": "完全图是否以最少门数形成近似酉设计？",
+          "value": "该猜想给出均匀边采样线路的最小门数，并确定完全图所需门数的增长阶。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniel Belkin",
+          "James Allen",
+          "Bryan K. Clark"
+        ],
+        "locator": "Section Three, subsection Five, page Nine, Conjecture Three of the arXiv version two manuscript by Belkin, Allen, and Clark.",
+        "path": "README.md",
+        "prior_credit": "Belkin, Allen, and Clark formulated the conjecture. The lower bound from anticoncentration for second moments uses the work cited as reference two in their paper.",
+        "revision": "f23c84e8630300749add7e9a2f1592d836dddce5",
+        "sha256": "74ef2d1986ede6f49c74d8f874f53a2bcb1e3e4dd6110dd1d64c6d1e1f6bf739"
+      },
+      "state": "preparing",
+      "target_digest": "bf5bda9c1c7836e26e0bef580ccb989f74206a3d5d1f1ae2f2677dee6febf9f7"
+    }
+  }
 }
