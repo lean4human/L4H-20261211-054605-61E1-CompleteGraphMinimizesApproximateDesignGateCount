@@ -24,6 +24,30 @@
           "value": "该猜想给出均匀边采样线路的最小门数，并确定完全图所需门数的增长阶。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty edge set lies outside uniform edge sampling. Unordered edges are counted once, disconnected graphs with an edge remain available, and the empty circuit gives the identity map. Ties are allowed and the comparison with an infinite competing threshold always holds.",
+        "correspondence": {
+          "conclusion": "The complete graph reaches the design condition within any successful gate count for a competing graph. For all sufficiently large site counts it has a successful count below a constant times the site count times its logarithm and every successful count satisfies the corresponding lower bound.",
+          "correspondence": "The natural gate counts with the design property define the least count by well ordering. The existential witness for the complete graph implements the comparison with the least count and the two asymptotic bounds impose a finite attained threshold and a lower bound on that threshold.",
+          "definitions": "Page four specifies uniform edge sampling and Haar local gates. Page eighteen defines the general moment channel and page two defines the multiplicative comparison to global Haar. Finite dimensional Haar averages are represented by orthogonal projections and complete positivity by the Choi matrix.",
+          "hypotheses": "The comparison fixes the number of sites, a nontrivial local dimension, a positive design order and a positive real tolerance. A competing simple graph must have an edge for the stipulated uniform draw. The growth assertion fixes dimension, order and tolerance before the site count grows.",
+          "reviewer": "site-review-yUXNjCurLqH0rjCT9dmN_WO3Pj7vKGygAmIzaDDO1J8",
+          "scope": "Both assertions of Conjecture Three are included for the sequential single edge sampling model. The source uses its two design data as numerical evidence and states the conjecture at general design order. Conjecture Four and the separate question about even depth permuted brickwork have their own source locations.",
+          "source_statement": "Conjecture Three on page nine gives both complete graph optimality in gate count among uniformly edge sampled graphs and the order of that gate count. The first bullet on page seventeen asks for proofs of the conjectures."
+        },
+        "dependencies": "Moment composition uses independent draws as in Appendix A subsection Twelve. The finite dimensional Haar projection and the Choi criterion identify the matrix definitions. The second moment lower bound in Appendix A subsection Thirteen and the finite numerical data provide only partial evidence for the conjecture.",
+        "domains": "Sites are indexed by a finite set of the stated size. Local, replicated, and operator bases are finite product bases over the complex numbers. Site count, dimension, design order, threshold and gate counts are natural numbers, and the error and growth constants are real.",
+        "evidence": {
+          "audit_sha256": "205edaaef1e3dae8298547f02aa3ad78de00f9baf12718e5b6202887b6514fe2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "45dd5132e9f1abaa3f6cfdd02f949d348f72e274730ceb6aabc92ef264066fe4"
+        },
+        "nonvacuity": "On two sites the complete graph has one edge and one Haar gate already acts on the whole space, so its moment equals the global Haar moment at every order. The asymptotic clause explicitly requires a successful gate count at every sufficiently large site count.",
+        "preparer": "site-publication-f23c84e8630300749add7e9a2f1592d836dddce5",
+        "reviewer": "site-review-yUXNjCurLqH0rjCT9dmN_WO3Pj7vKGygAmIzaDDO1J8",
+        "source_sha256": "74ef2d1986ede6f49c74d8f874f53a2bcb1e3e4dd6110dd1d64c6d1e1f6bf739",
+        "target_digest": "bf5bda9c1c7836e26e0bef580ccb989f74206a3d5d1f1ae2f2677dee6febf9f7"
+      },
       "source": {
         "authors": [
           "Daniel Belkin",
@@ -36,7 +60,7 @@
         "revision": "f23c84e8630300749add7e9a2f1592d836dddce5",
         "sha256": "74ef2d1986ede6f49c74d8f874f53a2bcb1e3e4dd6110dd1d64c6d1e1f6bf739"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bf5bda9c1c7836e26e0bef580ccb989f74206a3d5d1f1ae2f2677dee6febf9f7"
     }
   }

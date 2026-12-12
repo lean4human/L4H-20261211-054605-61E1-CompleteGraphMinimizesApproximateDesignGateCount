@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is included and an empty set of successful counts for the competing graph gives a vacuous implication, as the positive infinity convention requires.",
+      "clause": "least-successful-gate-count",
+      "conclusion": "Every successful count for a competing graph bounds a witness count for the complete graph from above.",
+      "definitions": "The threshold is the least natural count satisfying the multiplicative design test, with positive infinity when the set is empty.",
+      "dependencies": "The equivalence with the threshold comparison uses well ordering of natural numbers and the chosen ordering of positive infinity.",
+      "hypotheses": "Gate counts are nonnegative integers and success is measured relative to normalized global Haar at the fixed tolerance.",
+      "nonvacuity": "The sole two site edge applies a global Haar gate and gives a successful count of one for every permitted order and error.",
+      "quantifiers": "Fix the site count, local dimension, order, tolerance and graph before quantifying over all natural gate counts.",
+      "scope_and_credit": "The least count formulation spells out the gate count comparison in Conjecture Three of Belkin, Allen, and Clark.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The condition on endpoint order counts each edge once. Isolated sites contribute identity factors to lifted edge gates.",
+      "clause": "uniform-edge-and-local-haar",
+      "conclusion": "The one gate moment is the normalized sum of local edge moment projections over the adjacency pairs in increasing order.",
+      "definitions": "The two site matrix uses a pair of local coordinates and the lifted matrix inserts Kronecker deltas on all remaining sites.",
+      "dependencies": "The local Haar integral is identified by the projection onto the common fixed space for all two site unitaries.",
+      "hypotheses": "A simple graph supplies loopless symmetric adjacency and its nonempty edge set allows normalization by its cardinality.",
+      "nonvacuity": "On two sites the complete graph has exactly one summand, and lifting its gate gives a unitary on the entire site space.",
+      "quantifiers": "For a graph with an edge, the one gate expectation runs over each unordered edge and every local Haar draw on its two endpoints.",
+      "scope_and_credit": "The opening paragraph of section three on page four gives the uniform edge selection and local Haar distribution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zeroth matrix power is the identity superoperator and corresponds to a circuit with zero gates.",
+      "clause": "independent-sequential-composition",
+      "conclusion": "The expected conjugation of the circuit is the corresponding power of the one gate moment matrix.",
+      "definitions": "A single gate is one edge draw and one local Haar draw. The circuit composes that many lifted gates in sequence.",
+      "dependencies": "Appendix A subsection Twelve derives the moment power formula for independently sampled unitaries.",
+      "hypotheses": "All gate draws are independent and the graph stays fixed throughout the circuit for the stated count.",
+      "nonvacuity": "The eligible one edge graph draws that edge at every step, while the local unitaries remain independently Haar distributed.",
+      "quantifiers": "For every natural count, each gate uses a fresh independent draw from the same distribution on edges and local unitaries.",
+      "scope_and_credit": "The graph sampled circuits of section three use sequential single gates. Section five studies parallel layers under separate sampling rules.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order one the replica product is a single matrix entry and at two sites the edge unitary group acts on the full space.",
+      "clause": "replica-and-haar-moments",
+      "conclusion": "The global and edge expectations are the projections onto their respective spaces of vectors fixed by every conjugation in the corresponding unitary group.",
+      "definitions": "Replica tensor matrix entries multiply across the replica index. For an output operator entry, each input entry is weighted by the conjugate of the left tensor matrix entry and the right tensor matrix entry.",
+      "dependencies": "Invariant normalized Haar averaging of a unitary action has fixed image and orthogonal residual. Those two properties uniquely determine the projections in the finite operator space.",
+      "hypotheses": "The Hilbert space has one local factor per site and the design order sets the number of copies. The matrices in the fixed space definitions are square unitaries.",
+      "nonvacuity": "Haar averages exist for these compact unitary groups, and their fixed subspaces contain the vectorized identity operator.",
+      "quantifiers": "For the fixed positive design order the conjugations act on all operators on that many replicas, with a Haar draw on either the full space or the two endpoint space.",
+      "scope_and_credit": "Equation Thirty One on page eighteen is the general moment formula and Equation Two on page two specializes it to second moments.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sign of the lower scaling factor follows from the chosen tolerance, and both order inequalities have the same stipulated definition for every positive tolerance.",
+      "clause": "two-completely-positive-differences",
+      "conclusion": "The Haar moment scaled by one plus the error dominates the circuit moment in complete positive order, and the circuit moment dominates the Haar moment scaled by one minus the error.",
+      "definitions": "The Choi matrix arranges the input indices in its first coordinates and output indices in its second coordinates. Hermiticity and a nonnegative real quadratic form express its positive semidefiniteness.",
+      "dependencies": "The finite dimensional Choi criterion equates complete positivity of a linear map with positive semidefiniteness of its Choi matrix.",
+      "hypotheses": "The real tolerance is positive and the circuit moment and global Haar moment act on the same replicated operator space.",
+      "nonvacuity": "When the two moments coincide, both differences are positive multiples of the common Haar channel and satisfy the condition.",
+      "quantifiers": "For each of the two difference maps, the Choi identity is checked on every pair of indices and the quadratic form on every complex vector.",
+      "scope_and_credit": "Section Two subsection One defines the complete positive differences and the design threshold. Applying the same criterion at general order follows the conjecture and Equation Thirty One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality is allowed and for the complete graph as its own comparator the given successful count itself is a witness.",
+      "clause": "complete-graph-gate-count-comparison",
+      "conclusion": "The complete graph threshold is at most the threshold of each comparison graph.",
+      "definitions": "The top simple graph on the finite site set is complete. Its comparison witness is a successful natural gate count at most the competing count.",
+      "dependencies": "The equivalence with the least gate count inequality uses the natural count interpretation and the same multiplicative design predicate for both graphs.",
+      "hypotheses": "The comparison graph has at least one edge and uses independent gate sampling on the same number of sites with identical dimension, order and error tolerance.",
+      "nonvacuity": "The comparison includes connected graphs, with a successful count supplied by one Haar gate in the two site case.",
+      "quantifiers": "Every site count at least two, local dimension at least two, positive natural order, positive real tolerance and eligible graph is quantified before successful competing gate counts.",
+      "scope_and_credit": "Section Three subsection Five first compares gate counts over graph sampled architectures, and Figure Nine panel A illustrates this assertion for second moments.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The large size threshold excludes sizes below two. The upper witness rules out an infinite threshold in the range of the bound.",
+      "clause": "complete-graph-asymptotic-gate-count",
+      "conclusion": "The least successful gate count exists at each sufficiently large size and lies between positive constant multiples of the stated rate.",
+      "definitions": "The rate uses the site count times its natural logarithm. The upper bound requires a successful count and the lower bound applies to all successful counts.",
+      "dependencies": "Well ordering turns the successful witnesses into minima and the universal lower bound applies to those minima. A fixed logarithm base changes only constants.",
+      "hypotheses": "The local dimension is at least two, the design order is positive, the error is positive, and the site count threshold is at least two.",
+      "nonvacuity": "The requirement to produce a successful count at every site count above the threshold gives the asymptotic claim a finite minimum there.",
+      "quantifiers": "Fix dimension, order and error first. Positive real constants and a natural threshold then work for every larger site count.",
+      "scope_and_credit": "The final phrase of Conjecture Three states the growth order. The paper describes the second moment lower bound via anticoncentration and gives numerical evidence for the behavior of the complete graph.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "45dd5132e9f1abaa3f6cfdd02f949d348f72e274730ceb6aabc92ef264066fe4",
+  "repository": "lean4human/L4H-20261211-054605-61E1-CompleteGraphMinimizesApproximateDesignGateCount",
+  "reviewer_operation": "site-review-yUXNjCurLqH0rjCT9dmN_WO3Pj7vKGygAmIzaDDO1J8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete numbered conjecture on page nine includes both the pointwise comparison and the asymptotic claim. The audit follows the graph sampling on page four, the general moment formula on page eighteen, the error and threshold on page two, and the independent moment composition on page twenty-five. It accounts for the graph domain, parameter order, empty circuit, missing finite minimum and both asymptotic inequalities. The separate connection count and even depth brickwork questions have their own source statements.",
+  "source_digest": "74ef2d1986ede6f49c74d8f874f53a2bcb1e3e4dd6110dd1d64c6d1e1f6bf739",
+  "target_id": "proposition"
+}
